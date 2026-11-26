@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Todo List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Todo List</h1>
+        <p class="subtitle">Organize your daily tasks</p>
+
+        <form id="taskForm">
+
+            <div class="input-area">
+
+                <input type="text" id="taskInput" placeholder="Enter your task..." autocomplete="off">
+
+                <button type="submit" id="submitBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+            <p id="message"></p>
+
+        </form>
+
+        <h2>My Tasks</h2>
+
+        <ul id="taskList"></ul>
+
+        <button type="button" id="resetBtn" class="reset-btn">
+            Reset All Tasks
+        </button>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

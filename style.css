@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #eef1f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    text-align: center;
+    color: #303b65;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin-bottom: 30px;
+}
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+input:focus {
+    border-color: #5267d9;
+    box-shadow: 0 0 4px rgba(82, 103, 217, 0.3);
+}
+button {
+    padding: 12px 17px;
+    border: none;
+    border-radius: 7px;
+    background: #5267d9;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+#message {
+    font-size: 14px;
+    margin-top: 10px;
+    min-height: 20px;
+}
+.success {
+    color: green;
+}
+.error {
+    color: red;
+}
+h2 {
+    color: #303b65;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+#taskList {
+    list-style: none;
+}
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #f3f5fb;
+    padding: 13px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border-left: 4px solid #5267d9;
+}
+.task-text {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: #333;
+    font-size: 15px;
+}
+.actions {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+.edit-btn {
+    background: #e6a32e;
+}
+.delete-btn {
+    background: #e74c3c;
+}
+.empty-message {
+    color: #999;
+    text-align: center;
+    padding: 20px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+}
+.reset-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #303b65;
+}
+@media (max-width: 450px) {
+    .container {
+        padding: 20px;
+    }
+    .input-area {
+        flex-direction: column;
+    }
+    .input-area button {
+        width: 100%;
+    }
+    #taskList li {
+        align-items: flex-start;
+    }
+    .actions {
+        flex-direction: column;
+    }
+}
